@@ -9,6 +9,7 @@ Site estático publicado em <https://perseucounterintelligence.com> pelo GitHub 
   - `privacidade/`: página de privacidade.
   - `a-perseu/`, `metodo/`, `publicacoes/`, `casos/`: endereços do site anterior, que levam à seção correspondente. São gerados pelo build; não editar à mão.
   - `404.html`, `robots.txt`, `sitemap.xml` e as imagens.
+  - `CNAME`: o domínio do site. Não apagar: sem ele o GitHub deixa de responder pelo domínio.
 - `tools/build.mjs`: passo de build (Node 18 ou mais recente, sem dependências).
 
 ## Editar e publicar
