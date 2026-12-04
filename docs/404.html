@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Página não encontrada | Perseu Counterintelligence</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#06090B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2306090B'/%3E%3Cpath d='M32 8 53 20v24L32 56 11 44V20z' fill='none' stroke='%23C6A66F' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='M32 56V25' stroke='%23C6A66F' stroke-width='4'/%3E%3Ccircle cx='32' cy='21' r='3.5' fill='%23C6A66F'/%3E%3C/svg%3E">
+<style>
+/* Página avulsa: pode ser servida em qualquer caminho, por isso não depende de outros arquivos. */
+*,*::before,*::after{box-sizing:border-box}
+html{color-scheme:dark}
+body{margin:0;min-height:100vh;min-height:100dvh;display:grid;grid-template-rows:auto 1fr auto;background:#06090B;color:#ECE7DC;font:400 1.0625rem/1.6 "Segoe UI","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid #E8D2A2;outline-offset:3px}
+.in{width:100%;max-width:1380px;margin-inline:auto;padding-inline:clamp(20px,4.4vw,68px)}
+header .in{display:flex;align-items:center;height:76px}
+.brand{display:inline-flex;align-items:center;gap:.65rem;color:#C6A66F}
+.brand svg{width:38px;height:38px}
+.brand span{display:grid;line-height:1}
+.brand b{font:700 1.32rem/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.01em}
+.brand i{margin-top:.26rem;font:700 .465rem/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.055em}
+main{display:grid;align-content:center;padding-block:clamp(40px,8vh,96px)}
+.mono{font:500 .72rem/1.35 ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;letter-spacing:.16em;text-transform:uppercase}
+.label{display:flex;align-items:center;gap:.85rem;color:#C6A66F}
+.label::before{content:"";flex:none;width:30px;height:1px;background:currentColor}
+h1{max-width:14ch;margin:1.4rem 0 0;font:400 clamp(2.6rem,7vw,5.6rem)/.98 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;letter-spacing:-.03em;text-wrap:balance}
+p{margin:0}
+.lead{max-width:52ch;margin-top:1.6rem;font-size:clamp(1.06rem,1.32vw,1.22rem);line-height:1.55;color:#B6B7AF}
+.en{margin-top:.5rem;font-size:.95rem;color:#7F8B8D}
+.act{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2.2rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:.9rem 1.5rem;border:1px solid transparent;font:500 .95rem/1.1 "Segoe UI","Helvetica Neue",Arial,sans-serif;transition:background .25s,border-color .25s}
+.btn--gold{background:#C6A66F;color:#0A0D0E}
+.btn--gold:hover{background:#E8D2A2}
+.btn--line{border-color:rgba(236,231,220,.24)}
+.btn--line:hover{border-color:#ECE7DC;background:rgba(236,231,220,.05)}
+footer{border-top:1px solid rgba(236,231,220,.11);color:#7F8B8D}
+footer .in{padding-block:1.3rem calc(1.3rem + env(safe-area-inset-bottom,0px))}
+</style>
+</head>
+<body>
+<header>
+  <div class="in">
+    <a class="brand" href="/" data-home aria-label="Perseu Counterintelligence, início">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M32 4 56 18v28L32 60 8 46V18z"/><path d="M32 60V20M32 30h7a5 5 0 0 1 0 10h-7M39 30v-4M8 26h12M32 40h-8M56 46H42"/><circle cx="32" cy="16" r="3"/><circle cx="39" cy="23" r="3"/><circle cx="23" cy="26" r="3"/><circle cx="21" cy="40" r="3"/><circle cx="39" cy="46" r="3"/></g></svg>
+      <span><b>PERSEU</b><i>COUNTERINTELLIGENCE</i></span>
+    </a>
+  </div>
+</header>
+<main>
+  <div class="in">
+    <p class="mono label">Erro 404</p>
+    <h1>Este endereço não existe.</h1>
+    <p class="lead">A página pode ter mudado de lugar. O site da Perseu está reunido em um único endereço, com os casos, a atuação e o contato.</p>
+    <p class="en" lang="en">This address does not exist. The Perseu site now lives on a single page.</p>
+    <p class="act">
+      <a class="btn btn--gold" href="/" data-home>Ir para o início</a>
+      <a class="btn btn--line" href="/#contato" data-home="#contato">Solicitar avaliação</a>
+    </p>
+  </div>
+</main>
+<footer>
+  <div class="in"><p class="mono">Perseu Counterintelligence · São Paulo, Brasil</p></div>
+</footer>
+<script>
+/* Fora do domínio próprio (endereço de prévia do GitHub), o site mora em uma subpasta. */
+(function () {
+  var base = /\.github\.io$/i.test(location.hostname) ? '/' + location.pathname.split('/')[1] + '/' : '/';
+  var links = document.querySelectorAll('[data-home]');
+  for (var i = 0; i < links.length; i++) links[i].setAttribute('href', base + links[i].getAttribute('data-home'));
+})();
+</script>
+</body>
+</html>
