@@ -255,6 +255,9 @@ button{font:inherit;color:inherit}
 .bio__links{display:flex;flex-wrap:wrap;gap:.8rem 2rem;margin-top:.8rem}
 
 /* ───────── Imprensa ───────── */
+.press__lede{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.6fr) 10.5rem;gap:.7rem clamp(16px,3.2vw,56px);align-items:baseline;padding-block:clamp(1.2rem,1.8vw,1.7rem);border-top:1px solid var(--line-2)}
+.press__lede .mono{color:var(--gold)}
+.press__lede p + p{max-width:60ch;font-size:1rem;line-height:1.6;color:var(--bone-2)}
 .press{border-top:1px solid var(--line-2)}
 .press > li{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.6fr) 10.5rem;gap:.9rem clamp(16px,3.2vw,56px);align-items:start;padding-block:clamp(1.4rem,2.1vw,2rem);border-bottom:1px solid var(--line)}
 .press__out{font:400 clamp(1.45rem,2.3vw,2.1rem)/1.05 var(--f-display);letter-spacing:-.02em}
@@ -371,7 +374,7 @@ button{font:inherit;color:inherit}
 }
 @media (max-width:920px){
   :root{--hdr:66px}
-  .hero__grid,.sec__head,.crit__top,.net,.founder,.faq,.contact__grid,.features,.practice > li,.trio,.who,.trio__list,.press > li,.ftr__top,.doc__part,.doc__video{grid-template-columns:minmax(0,1fr)}
+  .hero__grid,.sec__head,.crit__top,.net,.founder,.faq,.contact__grid,.features,.practice > li,.trio,.who,.trio__list,.press > li,.press__lede,.ftr__top,.doc__part,.doc__video{grid-template-columns:minmax(0,1fr)}
   .sec__head{align-items:start}
   .globe{width:min(100%,480px)}
   .names{grid-template-columns:minmax(0,1fr)}
